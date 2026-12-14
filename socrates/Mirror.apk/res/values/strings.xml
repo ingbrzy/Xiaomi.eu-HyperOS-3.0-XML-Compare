@@ -147,6 +147,8 @@
     <string name="close">Close</string>
     <string name="confirm_device_credential_password">Use password</string>
     <string name="connect_fail_busy_mishare">Looks like the other device is transferring files now. Wait until the transfer is finished and try again.</string>
+    <string name="connect_fail_local_hotspot">"Personal hotspot is on for this device. Connect %s to this device's hotspot, or turn off the hotspot and try again."</string>
+    <string name="connect_fail_peer_hotspot">%s has personal hotspot turned on. Connect this device to that hotspot, or turn off that hotspot and try again.</string>
     <string name="connecting_pc">Connecting to computer…</string>
     <string name="content_des_mirror_has_connect">Displaying Home screen+</string>
     <string name="copy">Copy</string>
@@ -320,6 +322,10 @@
     <string name="island_default_market_name_tablet">Xiaomi tablet</string>
     <string name="island_disconnected_button">Turn off</string>
     <string name="island_disconneted_title">Disconnected</string>
+    <string name="island_traffic_content">From %1$s</string>
+    <string name="island_traffic_dismiss_button">Ignore</string>
+    <string name="island_traffic_dismiss_toast">Navigation alerts are off. You can turn them on in \"Smart devices\" on your vehicle.</string>
+    <string name="island_traffic_green_title">Please drive</string>
     <string name="item_view_role_description">Tab</string>
     <string name="keyboard_error_subtitle">Unlock on \"%s\"</string>
     <string name="keyboard_error_title">Too many attempts</string>
@@ -416,6 +422,8 @@ To continue, select a device again on your computer."</string>
     <string name="message_log">Message logs</string>
     <string name="mi_drop">Xiaomi Share</string>
     <string name="midnight">Night</string>
+    <string name="mirror_busy_local_hotspot">Device is busy. Turn off the hotspot and try again.</string>
+    <string name="mirror_busy_peer_hotspot">Device is busy. Turn off the hotspot on the other device and try again.</string>
     <string name="mirror_call_closed">This call was answered on another device</string>
     <string name="mirror_to_settings_phone_content">Turn on Home screen+ now?</string>
     <string name="mirror_to_settings_remote_pad_content">You can turn on Home screen+ in Settings > Interconnectivity.</string>
@@ -1055,8 +1063,9 @@ to continue"</string>
     <string name="time_picker_label_minute">M</string>
     <string name="tips_call_content">You have an incoming call. Answer it on your %s.</string>
     <string name="tips_call_title">"Home screen+ doesn't support calling"</string>
-    <string name="tips_check_in_phone_please">View and continue on your phone</string>
-    <string name="tips_set_with_phone_please">Continue on phone</string>
+    <string name="tips_check_in_phone_please">"This page contains sensitive data and can't be displayed or recorded"</string>
+    <string name="tips_check_in_phone_please_back">Back</string>
+    <string name="tips_set_with_phone_please">Privacy protection</string>
     <string name="to_settings">Settings</string>
     <string name="today">Today</string>
     <string name="tomorrow">Tomorrow</string>
